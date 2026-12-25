@@ -1,0 +1,8 @@
+payment_id,order_id,kind,amount_gbp
+PAY-1,ORD-101,capture,24.50
+PAY-2,ORD-102,capture,20.00
+PAY-3,ORD-102,capture,15.00
+PAY-4,ORD-104,capture,40.00
+PAY-5,ORD-104,refund,5.00
+PAY-6,ORD-105,capture,13.00
+PAY-7,ORD-999,capture,8.00
